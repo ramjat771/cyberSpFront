@@ -5,6 +5,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  font-family: "Segoe UI", sans-serif;
 }
 
 /* Overlay */
@@ -12,7 +13,7 @@
   position: absolute;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.65);
+  background: rgba(0, 0, 0, 0.7);
 }
 
 /* Content */
@@ -22,6 +23,7 @@
   text-align: center;
   color: white;
   max-width: 600px;
+  padding: 20px;
 }
 
 /* Logo */
@@ -32,8 +34,9 @@
 
 /* Headings */
 .home-content h1 {
-  font-size: 40px;
+  font-size: 42px;
   color: #f4c542;
+  margin-bottom: 10px;
 }
 
 .home-content h2 {
@@ -44,9 +47,10 @@
 .home-content p {
   margin: 20px 0;
   font-size: 16px;
+  opacity: 0.9;
 }
 
-/* Button */
+/* Raise Request Button */
 .raise-btn {
   padding: 14px 28px;
   font-size: 18px;
@@ -55,9 +59,80 @@
   border-radius: 8px;
   cursor: pointer;
   transition: 0.3s;
+  font-weight: bold;
 }
 
 .raise-btn:hover {
   background: #d4a017;
   transform: scale(1.05);
+}
+
+/* Admin Button */
+.admin-btn {
+  margin-top: 15px;
+  padding: 10px 22px;
+  font-size: 14px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* Admin Box */
+.admin-box {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Input */
+.admin-box input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 200px;
+}
+
+/* Submit Button */
+.admin-box button {
+  padding: 10px 16px;
+  background: #f4c542;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.admin-box button:hover {
+  background: #d4a017;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .home-content h1 {
+    font-size: 30px;
+  }
+
+  .home-content h2 {
+    font-size: 20px;
+  }
+
+  .raise-btn {
+    width: 100%;
+  }
+
+  .admin-box input {
+    width: 100%;
+  }
 }
