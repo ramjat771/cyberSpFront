@@ -59,7 +59,7 @@ const RaiseRequest = () => {
       setLoading(true);
       setError("");
 
-      const res = await fetch("http://localhost:3009/api/request", {
+      const res = await fetch("http://187.127.150.229:3009/api/request", {
         method: "POST",
         body: formData,
       });
