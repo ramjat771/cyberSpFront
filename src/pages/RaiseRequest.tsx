@@ -59,7 +59,7 @@ const RaiseRequest = () => {
       setLoading(true);
       setError("");
 
-      const res = await fetch("https://cyberrajasthan.online/api/api/request", {
+      const res = await fetch("https://cyberrajasthan.online/api/request", {
         method: "POST",
         body: formData,
       });
